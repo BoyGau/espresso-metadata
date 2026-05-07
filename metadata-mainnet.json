@@ -1,1 +1,17 @@
-
+{
+  "name": "BoyGau",
+  "description": "Ensuring Stability, Security, and Active Contribution to Blockchain Networks https://boygau.top",
+  "pub_key": "BLS_VER_KEY~PgF0W32tsLJkPMCrSHjxbpXbyDzylGwU-YuZcVk5MSrBrQPshiJh9thcHiX3aLS5UOrA8zijrFSxkNtnfij0LPETRVl3GDTGbk7ZE-GUQ8FX7M3DUXpanJFggyTrbmcfK_3JDqdIUoPklUY9IfAJVb9kt9txOzIQ3sK3MYH3sKvZ",
+  "icons": {
+    "small": {
+      "1x": "https://raw.githubusercontent.com/BoyGau/espresso-metadata/main/icon-1.jpg",
+      "2x": "https://raw.githubusercontent.com/BoyGau/espresso-metadata/main/icon-3.jpg",
+      "3x": "https://raw.githubusercontent.com/BoyGau/espresso-metadata/main/icon-5.jpg"
+    },
+    "medium": {
+      "1x": "https://raw.githubusercontent.com/BoyGau/espresso-metadata/main/icon-2.jpg",
+      "2x": "https://raw.githubusercontent.com/BoyGau/espresso-metadata/main/icon-4.jpg",
+      "3x": "https://raw.githubusercontent.com/BoyGau/espresso-metadata/main/icon-6.jpg"
+    }
+  }
+}
